@@ -2,6 +2,11 @@
 
 For using Git on this project, the preferred workflow for when a developer is working on the ticket entails the following steps, categorized chronologically as to what the developer should do every time they start on a new task.
 
+## Branches
+- **master** - This branch is only for release-quality code. This should never have any commits pushed to it directly.
+- **develop** - This branch is used for development work and is usually more up-to-date than master. Pull requests should merge with this branch
+- **any-ticket-branches** - As developers work on tickets, many other ticket branches will appear. Details for this branch are provided below.
+
 ## Before starting on a new task
 
 When a task is chosen to be implemented by a developer, they will need to follow these steps before working on the project:
