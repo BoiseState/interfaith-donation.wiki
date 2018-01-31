@@ -7,6 +7,8 @@ This page lists out links to various resources that will be helpful if you are u
 
 ### Spring
 * [Quick Start](https://projects.spring.io/spring-framework/#quick-start)
+* [Accessing Data with JPA](https://spring.io/guides/gs/accessing-data-jpa/)
+* [Accessing JPA Data with REST](https://spring.io/guides/gs/accessing-data-rest/)
 
 ### Vue.js
 * [Official Guide](https://vuejs.org/v2/guide/)
