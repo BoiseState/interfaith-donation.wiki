@@ -1,7 +1,5 @@
 This page lists out links to various resources that will be helpful if you are unfamiliar with specific technologies used in this project.
 
-### Interfaith Sanctuary
-
 ### Ionic
 * [Installation](https://ionicframework.com/docs/intro/installation/)
 * [UI Components](https://ionicframework.com/docs/components/)
