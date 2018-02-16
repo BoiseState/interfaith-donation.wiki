@@ -12,3 +12,9 @@ This page lists out links to various resources that will be helpful if you are u
 
 ## Vue.js
 * [Official Guide](https://vuejs.org/v2/guide/)
+
+### Useful Docker commands
+* List all containers: `docker ps -a`
+* Build the container:`docker build -t <image-name> <path>`
+* Run the container: `docker run -d <image-name>`
+* Get container info: `docker inspect <container-ID>`
