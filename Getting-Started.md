@@ -22,8 +22,8 @@ This page provides general information on how to set up various technologies use
 
 ## Starting Docker Container for Windows (for PostgreSQL database)
 1. Install Docker (this requires Windows Pro) otherwise you should probably use a Linux VM
-2. docker build -t [container name] .
-3. docker run -d [container name]
+2. `docker build -t [container name] .`
+3. `docker run -d [container name]`
 4. Continue with next set of steps
 
 ## Configuring IntelliJ with Docker Container Running PSQL DB
