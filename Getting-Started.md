@@ -20,6 +20,12 @@ This page provides general information on how to set up various technologies use
 10. Your project should be imported. Expand & select `org.interfaithsanctuary:donation-api` then do `build` & `run`.
 ***
 
+## Starting Docker Container for Windows (for PostgreSQL database)
+1. Install Docker (this requires Windows Pro) otherwise you should probably use a Linux VM
+2. docker build -t [container name] .
+3. docker run -d [container name]
+4. Continue with next set of steps
+
 ## Configuring IntelliJ with Docker Container Running PSQL DB
 1. Make sure that you have the container ID by running `docker ps`.
 2. Run `docker inspect <container-ID>` to get the IP address of your the docker container. Make sure to **save it**.
