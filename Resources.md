@@ -19,4 +19,4 @@ This page lists out links to various resources that will be helpful if you are u
 * Build the container:`docker build -t <image-name> <path>`
 * Run the container: `docker run -d <image-name>`
 * Get container info: `docker inspect <container-ID>`
-* Connect to database in Docker container with psql: `psql -h localhost -p 5050 -d charity -U docker --password`
+* Connect to database in Docker container with psql (Postgres CLI): `psql -h localhost -p 5050 -d charity -U docker --password`
