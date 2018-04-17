@@ -47,3 +47,13 @@ This page provides general information on how to set up various technologies use
 10. FYI: The tab on the left named `charity@containerIP` is where you execute the queries and the bottom window is the console.
       * MORE HELP: You may - [Click here](https://www.jetbrains.com/help/idea/running-a-dbms-image-and-connecting-to-the-database.html#connect_to_db) to see the configuration with pictures.
 ***
+## Building the app to a device
+Please note: Depending on the platform you are building for, you must have access to the binaries that come with their respective IDEs. For iOS deployment, XCode must be installed on the machine. For Android deployment, android studio must be on the machine. It is also important to note that an apple developer license ($99 annually) is required to deploy to an ios device, so android testing tends to be much easier. For more information about deployments to devices and testing, please visit [Testing your app](https://ionicframework.com/docs/v1/guide/testing.html). 
+1. Go to the front end client portion of the project `cd front-end-client`  
+2. Run `npm install` and `npm i -g ionic`  
+3. Run `ionic cordova build android`
+4. Run to run the project in its respective emulator `ionic cordova emulate android`
+ or `ionic cordova run android` to deploy it on a live device connected to the machine.
+
+if you are having troubles deploying to android because of the SDK licensing agreement, please visit [accepting the license agreement](https://stackoverflow.com/questions/39760172/you-have-not-accepted-the-license-agreements-of-the-following-sdk-components?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa) for help.
+***
